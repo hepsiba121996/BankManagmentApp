@@ -1,0 +1,690 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BankProject\\BankManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\controllers\\authcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\controllers\\authcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\services\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\services\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\iservices\\iloanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\iservices\\iloanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\iservices\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\iservices\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630093449_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankManagement\\Migrations\\20260630093449_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\mydbcontext\\bankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\mydbcontext\\bankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630090448_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankManagement\\Migrations\\20260630090448_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630090158_InitialCreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankManagement\\Migrations\\20260630090158_InitialCreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630084755_UpdateDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankManagement\\Migrations\\20260630084755_UpdateDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630082819_UpdateId.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankManagement\\Migrations\\20260630082819_UpdateId.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\iservices\\itransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\iservices\\itransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\iservices\\iacountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\iservices\\iacountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\iservices\\iroleservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\iservices\\iroleservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\iservices\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\iservices\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\iservices\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\iservices\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.311\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\iservices\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\iservices\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\dtos\\jwtresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\dtos\\jwtresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|d:\\bankproject\\bankmanagement\\bankmanagement\\bankmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E8D60AAC-BA7B-4B90-9B28-D8E2341B7C0C}|BankManagement\\BankManagement.csproj|solutionrelative:bankmanagement\\bankmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Models\\Role.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Models\\Role.cs",
+              "RelativeToolTip": "BankManagement\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T03:44:07.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Customerservice.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\Customerservice.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Services\\Customerservice.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\Customerservice.cs",
+              "RelativeToolTip": "BankManagement\\Services\\Customerservice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T12:55:24.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "BankManagement\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAkwC8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T12:55:24.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Program.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Program.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Program.cs",
+              "RelativeToolTip": "BankManagement\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwDMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T12:18:39.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoanService.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\LoanService.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Services\\LoanService.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\LoanService.cs",
+              "RelativeToolTip": "BankManagement\\Services\\LoanService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:34:11.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "BankManagement\\DTOs\\LoginDto.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "BankManagement\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T04:26:45.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController .cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Controllers\\AuthController .cs",
+              "RelativeDocumentMoniker": "BankManagement\\Controllers\\AuthController .cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Controllers\\AuthController .cs",
+              "RelativeToolTip": "BankManagement\\Controllers\\AuthController .cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA/wBsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:30:26.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Models\\Loan.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Models\\Loan.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Models\\Loan.cs",
+              "RelativeToolTip": "BankManagement\\Models\\Loan.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA9wB8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T11:05:47.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Services\\AuthService.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\AuthService.cs",
+              "RelativeToolTip": "BankManagement\\Services\\AuthService.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAIwJUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T07:07:08.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\AccountService.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Services\\AccountService.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\AccountService.cs",
+              "RelativeToolTip": "BankManagement\\Services\\AccountService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwCUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T01:53:35.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ILoanService.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\ILoanService.cs",
+              "RelativeDocumentMoniker": "BankManagement\\IServices\\ILoanService.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\ILoanService.cs",
+              "RelativeToolTip": "BankManagement\\IServices\\ILoanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:30:30.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoanController.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Controllers\\LoanController.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Controllers\\LoanController.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Controllers\\LoanController.cs",
+              "RelativeToolTip": "BankManagement\\Controllers\\LoanController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T13:05:42.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20260630090158_InitialCreated.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630090158_InitialCreated.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Migrations\\20260630090158_InitialCreated.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630090158_InitialCreated.cs",
+              "RelativeToolTip": "BankManagement\\Migrations\\20260630090158_InitialCreated.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T09:01:58.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "BankManagement\\IServices\\ICustomerService.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\ICustomerService.cs",
+              "RelativeToolTip": "BankManagement\\IServices\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T12:54:26.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BankDbContext.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\MyDbcontext\\BankDbContext.cs",
+              "RelativeDocumentMoniker": "BankManagement\\MyDbcontext\\BankDbContext.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\MyDbcontext\\BankDbContext.cs",
+              "RelativeToolTip": "BankManagement\\MyDbcontext\\BankDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T12:01:02.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Models\\Transaction.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Models\\Transaction.cs",
+              "RelativeToolTip": "BankManagement\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T11:04:26.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260630093449_InitialCreate.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630093449_InitialCreate.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Migrations\\20260630093449_InitialCreate.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630093449_InitialCreate.cs",
+              "RelativeToolTip": "BankManagement\\Migrations\\20260630093449_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T09:34:51.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20260630084755_UpdateDb.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630084755_UpdateDb.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Migrations\\20260630084755_UpdateDb.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630084755_UpdateDb.cs",
+              "RelativeToolTip": "BankManagement\\Migrations\\20260630084755_UpdateDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T08:48:00.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20260630090448_InitialCreate.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630090448_InitialCreate.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Migrations\\20260630090448_InitialCreate.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630090448_InitialCreate.cs",
+              "RelativeToolTip": "BankManagement\\Migrations\\20260630090448_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T09:04:49.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260630082819_UpdateId.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630082819_UpdateId.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Migrations\\20260630082819_UpdateId.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Migrations\\20260630082819_UpdateId.cs",
+              "RelativeToolTip": "BankManagement\\Migrations\\20260630082819_UpdateId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T08:28:41.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Account.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Models\\Account.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Models\\Account.cs",
+              "RelativeToolTip": "BankManagement\\Models\\Account.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T03:36:29.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Models\\Customer.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Models\\Customer.cs",
+              "RelativeToolTip": "BankManagement\\Models\\Customer.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T03:30:52.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Models\\User.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Models\\User.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Models\\User.cs",
+              "RelativeToolTip": "BankManagement\\Models\\User.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA8wAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T03:27:05.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Services\\UserService.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\UserService.cs",
+              "RelativeToolTip": "BankManagement\\Services\\UserService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T01:28:46.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ITransactionService.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\ITransactionService.cs",
+              "RelativeDocumentMoniker": "BankManagement\\IServices\\ITransactionService.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\ITransactionService.cs",
+              "RelativeToolTip": "BankManagement\\IServices\\ITransactionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T06:17:43.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TransactionService.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\TransactionService.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Services\\TransactionService.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\TransactionService.cs",
+              "RelativeToolTip": "BankManagement\\Services\\TransactionService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAADwvzIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T06:34:45.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TransactionController.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Controllers\\TransactionController.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Controllers\\TransactionController.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Controllers\\TransactionController.cs",
+              "RelativeToolTip": "BankManagement\\Controllers\\TransactionController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAYwCwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T07:26:23.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Controllers\\RoleController.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "BankManagement\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T09:56:07.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IAcountService.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\IAcountService.cs",
+              "RelativeDocumentMoniker": "BankManagement\\IServices\\IAcountService.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\IAcountService.cs",
+              "RelativeToolTip": "BankManagement\\IServices\\IAcountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T01:50:20.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "BankManagement\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAgwCwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T02:31:14.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\RoleService.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Services\\RoleService.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\RoleService.cs",
+              "RelativeToolTip": "BankManagement\\Services\\RoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T09:31:39.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IRoleServices.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\IRoleServices.cs",
+              "RelativeDocumentMoniker": "BankManagement\\IServices\\IRoleServices.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\IRoleServices.cs",
+              "RelativeToolTip": "BankManagement\\IServices\\IRoleServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T09:29:01.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "BankManagement\\DTOs\\RegisterDto.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "BankManagement\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:20:38.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\IUserService.cs",
+              "RelativeDocumentMoniker": "BankManagement\\IServices\\IUserService.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\IUserService.cs",
+              "RelativeToolTip": "BankManagement\\IServices\\IUserService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T01:16:54.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "BankManagement\\appsettings.json",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\appsettings.json",
+              "RelativeToolTip": "BankManagement\\appsettings.json",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvw8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-06T12:15:04.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Services\\EmailService.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Services\\EmailService.cs",
+              "RelativeToolTip": "BankManagement\\Services\\EmailService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T04:24:38.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\IAuthService.cs",
+              "RelativeDocumentMoniker": "BankManagement\\IServices\\IAuthService.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\IAuthService.cs",
+              "RelativeToolTip": "BankManagement\\IServices\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T06:54:33.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "BankManagement\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\Controllers\\UserController.cs",
+              "RelativeToolTip": "BankManagement\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA/wBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T01:15:34.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Microsoft.NET.Sdk.StaticWebAssets.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.311\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.311\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets",
+              "ViewState": "AgIAAJwCAAAAAAAAAAAcwKYCAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-06-28T09:54:05.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\IEmailService.cs",
+              "RelativeDocumentMoniker": "BankManagement\\IServices\\IEmailService.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\IServices\\IEmailService.cs",
+              "RelativeToolTip": "BankManagement\\IServices\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T04:21:49.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "JwtResponseDto.cs",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\DTOs\\JwtResponseDto.cs",
+              "RelativeDocumentMoniker": "BankManagement\\DTOs\\JwtResponseDto.cs",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\DTOs\\JwtResponseDto.cs",
+              "RelativeToolTip": "BankManagement\\DTOs\\JwtResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T04:27:49.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BankManagement.csproj",
+              "DocumentMoniker": "D:\\BankProject\\BankManagement\\BankManagement\\BankManagement.csproj",
+              "RelativeDocumentMoniker": "BankManagement\\BankManagement.csproj",
+              "ToolTip": "D:\\BankProject\\BankManagement\\BankManagement\\BankManagement.csproj",
+              "RelativeToolTip": "BankManagement\\BankManagement.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-06T03:47:20.396Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
